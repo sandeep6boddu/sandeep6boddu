@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Sandeep Boddu 👋</h1>
-<h3 align="center">Multi-Cloud DevOps & Full-Stack Engineer · Building AI agents with n8n, RAG & LLMs</h3>
+<h3 align="center">Multi-Cloud DevOps & Full-Stack Engineer · Building AI agents</h3>
 
 <p align="center">
   <a href="https://sandeepboddu.com"><img src="https://img.shields.io/badge/Portfolio-sandeepboddu.com-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
@@ -18,10 +18,9 @@ I turn ideas into secure, scalable and intelligent digital solutions.
 I've spent my whole career at **WebEnrich Solutions**, growing from web developer (2012) to PHP / full-stack developer, DevOps engineer, multi-cloud DevOps engineer, and now **Project Manager – Cloud & Software Engineering**. These days most of my time goes into multi-cloud platforms and AI-powered systems.
 
 - ☁️ Running Kubernetes platforms across **AKS, EKS and GKE** with GitOps
-- 🤖 Building **AI agents and automation** with n8n, LLMs and RAG
+- 🤖 Building **AI agents and automation**
 - 🛒 Shipping **Magento 2, WooCommerce and headless commerce** builds
 - 📈 Reusable IaC modules that cut onboarding time by **~40%**, and platforms run to a **99.9%+ SLA**
-- 📍 Based in **Katy, Texas**
 
 ---
 
